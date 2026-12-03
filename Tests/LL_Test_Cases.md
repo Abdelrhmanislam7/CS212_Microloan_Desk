@@ -1,12 +1,12 @@
-# Linked List Module - Test Cases
+# Linked List Test Cases
 
-| Test ID | Test Case | Input | Expected Output | Actual Output | Status | Screenshot |
-| :--- | :--- | :--- | :--- | :--- | :---: | :--- |
-| **TC-01** | Start program & show menu (Normal) | Run `test_linkedlist.cpp` | Display the 7 menu options and ask for user choice. | Displayed `Borrower Linked List Test` menu (1–7) and `Enter choice:`. | Pass | `LL_01_menu.png` |
-| **TC-02** | Display and delete on empty list (Empty Structure) | Choice `6` (Display), then Choice `3` with ID `100` | Show empty list messages without crashing. | Printed `No borrowers to display (list is empty).` and `The list is empty, nothing to delete.` | Pass | `LL_02_empty.png` |
-| **TC-03** | Insert at beginning/end & display (Normal / Boundary) | Add IDs `101`, `102` at end, then Choice `2` (Add at beginning) for ID `100` (`omer`, `0122`, `9000`), then Choice `6` | Place ID `100` at the head before `101` and `102`, and show count `3`. | Printed `Borrower added.` and listed `Borrowers (3):` starting with ID `100`, then `101`, then `102`. | Pass | `LL_03_add_display.png` |
-| **TC-04** | Insert duplicate borrower ID (Invalid Data) | Choice `1` (Add at end) with existing ID `101` (`khaled`, `012`, `600`) | Reject duplicate ID and show an error message. | Printed `Error: borrower ID 101 already exists.` without adding the record. | Pass | `LL_04_duplicate.png` |
-| **TC-05** | Search existing and missing ID (Normal / Boundary) | Choice `4` with ID `101`, then Choice `4` with ID `999` | Print full record for `101`, and print not found for `999`. | Printed details for ID `101` (`abdelrhman`), and printed `Borrower not found.` for `999`. | Pass | `LL_05_search.png` |
-| **TC-06** | Delete middle node from list (Boundary) | Choice `3` with ID `101`, then Choice `6` (Display) | Remove node `101`, link `100` to `102`, and update count to `2`. | Printed `Borrower deleted.` and display showed `Borrowers (2):` (`100` and `102`). | Pass | `LL_06_delete.png` |
-| **TC-07** | Non-numeric input & wrong menu choice (Invalid Data) | Enter `abc` for choice, then enter `9` | `readInt` catches text input and asks for a number; `9` shows invalid choice. | Printed `Invalid input, please enter a number:` for `abc`, and `Invalid choice` for `9`. | Pass | `LL_07_invalid.png` |
-| **TC-08** | Update existing borrower data (Normal) | Choice `5` for ID `102` with new name `Sara Mohamed`, phone `0199`, income `8000`, then Choice `6` | Update name, phone, and income for ID `102` while keeping ID and active loans unchanged. | Printed `Borrower updated.` and display confirmed the updated info for ID `102`. | Pass | `LL_08_update.png` |
+| ID | Test Case | Input | Expected Result | Actual Result | Status | Screenshot |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Open main menu | Run the program | Show menu options from 1 to 7 | Menu showed 7 options and asked for choice | Pass | LL_01_menu.png |
+| 2 | Display and delete from empty list | Choice 6, then choice 3 (ID: 100) | Print message that list is empty without crashing | Printed list is empty and nothing to delete | Pass | LL_02_empty.png |
+| 3 | Add borrower at beginning and display | Add IDs 101, 102 at end, then choice 2 (ID: 100, omer), then choice 6 | Add ID 100 as first node and display all 3 borrowers | Added successfully and displayed 3 borrowers starting with 100 | Pass | LL_03_add_display.png |
+| 4 | Add duplicate borrower ID | Choice 1 with existing ID 101 (khaled) | Reject duplicate ID and show error | Printed error that borrower ID 101 already exists | Pass | LL_04_duplicate.png |
+| 5 | Search for existing and non-existing ID | Choice 4 (ID: 101), then choice 4 (ID: 999) | Show borrower 101 details, and not found for 999 | Printed ID 101 details and Borrower not found for 999 | Pass | LL_05_search.png |
+| 6 | Delete borrower from middle | Choice 3 (ID: 101), then choice 6 | Delete ID 101 and keep 100 linked to 102 | Deleted ID 101 and display showed remaining 2 borrowers | Pass | LL_06_delete.png |
+| 7 | Enter invalid input and wrong choice | Enter "abc" for choice, then enter 9 | Ask for a valid number and reject choice 9 | Printed invalid input message, then invalid choice | Pass | LL_07_invalid.png |
+| 8 | Update borrower details | Choice 5 (ID: 102, Sara Mohamed, 0199, 8000), then choice 6 | Update name, phone, and income for ID 102 | Printed Borrower updated and showed new data in display | Pass | LL_08_update.png |
