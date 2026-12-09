@@ -16,5 +16,10 @@ struct LoanApplication {
     double amount;
     int durationMonths;
     string purpose;
-    string status; 
+    string status;
+};
+struct Decision {
+    int loanNo;
+    int borrowerID;
+    string status;     
 };
