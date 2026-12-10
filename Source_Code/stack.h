@@ -4,20 +4,20 @@
 #include "Models.h"
 using namespace std;
 
-Decision decisions[100];
-int top = -1;
-int n = 100;
+const int MAX_DECISIONS = 100;
+Decision decisions[MAX_DECISIONS];
+int decisionTop = -1;
 
 bool stackIsEmpty() {
-    return top == -1;
+    return decisionTop == -1;
 }
 
 bool stackIsFull() {
-    return top == n - 1;
+    return decisionTop == MAX_DECISIONS - 1;
 }
 
 int stackSize() {
-    return top + 1;
+    return decisionTop + 1;
 }
 
 bool pushDecision(int loanNo, int borrowerID, string status) {
@@ -30,10 +30,10 @@ bool pushDecision(int loanNo, int borrowerID, string status) {
         return false;
     }
     else {
-        top++;
-        decisions[top].loanNo = loanNo;
-        decisions[top].borrowerID = borrowerID;
-        decisions[top].status = status;
+        decisionTop++;
+        decisions[decisionTop].loanNo = loanNo;
+        decisions[decisionTop].borrowerID = borrowerID;
+        decisions[decisionTop].status = status;
         cout << "Decision for loan #" << loanNo << " (" << status << ") added to recent decisions.\n";
         return true;
     }
@@ -45,11 +45,11 @@ bool popDecision(Decision& d) {
         return false;
     }
     else {
-        d = decisions[top];
+        d = decisions[decisionTop];
         cout << "Removed decision: Loan #" << d.loanNo
             << " | Borrower ID: " << d.borrowerID
             << " | " << d.status << "\n";
-        top--;
+        decisionTop--;
         return true;
     }
 }
@@ -60,7 +60,7 @@ bool peekDecision(Decision& d) {
         return false;
     }
     else {
-        d = decisions[top];
+        d = decisions[decisionTop];
         return true;
     }
 }
@@ -71,7 +71,7 @@ void displayDecisions() {
     }
     else {
         cout << "Recent decisions (latest to oldest):\n";
-        for (int i = top; i >= 0; i--) {
+        for (int i = decisionTop; i >= 0; i--) {
             cout << "Loan #" << decisions[i].loanNo
                 << " | Borrower ID: " << decisions[i].borrowerID
                 << " | " << decisions[i].status << "\n";
