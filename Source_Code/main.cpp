@@ -3,10 +3,10 @@
 #include <string>
 #include "Models.h"
 #include "LinkedList.h"
-#include "Stack.h"
-#include "Queue.h"
+#include "stack.h"
+#include "queue.h"
 #include "BST.h"
-#include "Sorting.h"
+#include "sorting.h"
 using namespace std;
 
 const int MAX_ACTIVE_LOANS = 3;    
