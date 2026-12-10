@@ -178,6 +178,10 @@ void reviewNext() {
         cout << "No applications waiting for review." << endl;
         return;
     }
+if (stackIsFull()) {
+    cout << "Decision history is full. Cannot review now." << endl;
+    return;
+}
 
     int loanNo;
     dequeueLoan(loanNo);
