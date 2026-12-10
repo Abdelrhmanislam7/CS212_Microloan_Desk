@@ -3,23 +3,23 @@
 using namespace std;
 
 struct Borrower {
-    int borrowerID;
+    int borrowerID = 0;
     string name;
     string phone;
-    double monthlyIncome;
-    int activeLoansCount;
+    double monthlyIncome = 0;
+    int activeLoansCount = 0;
 };
 
 struct LoanApplication {
-    int loanNo;
-    int borrowerID;
-    double amount;
-    int durationMonths;
+    int loanNo = 0;
+    int borrowerID = 0;
+    double amount = 0;
+    int durationMonths = 0;
     string purpose;
     string status;
 };
 struct Decision {
-    int loanNo;
-    int borrowerID;
-    string status;     
+    int loanNo = 0;
+    int borrowerID = 0;
+    string status;
 };
