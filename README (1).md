@@ -22,10 +22,6 @@ This is a C++ console program. It manages borrowers and their loan applications.
 - BST: to store the loans and search for a loan by its number
 - Insertion Sort: to sort the borrowers by income
 
-We wrote all of them without the STL (no std::stack, std::queue, std::list or std::map).
-We also used an AI assistant to review the code, help write parts of it and run tests TC-13 to TC-22.
-This is explained in the References and Acknowledgements section of the report.
-
 ## How to run
 
 All the code is in the Source_Code folder. The main file is main.cpp.
