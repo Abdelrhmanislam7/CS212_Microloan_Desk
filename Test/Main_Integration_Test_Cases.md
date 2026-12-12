@@ -2,8 +2,6 @@
 
 All tests run on the real program (`Source_Code/main.cpp`). Screenshots are in the `Screenshots/` folder.
 
-TC-13 to TC-22 and the `MAIN_06` screenshot were run with the help of an AI assistant (Claude), which ran the program in a terminal session and captured the screenshots. When a test needed more than one screen, its screenshots are numbered `_1`, `_2`, `_3` in order. The exact keystrokes for Parts 2 and 3 are in `part2_input.txt` and `part3_input.txt`.
-
 ## Part 1: Core workflow
 
 | Test ID | Scenario & Type | Test Inputs | Expected Result | Actual Result | Outcome | Screenshot |
